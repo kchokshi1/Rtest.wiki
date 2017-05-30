@@ -1,28 +1,48 @@
 Welcome to the Rtest wiki!
 
-School Choice – An Unwise Option
-The topic of charter schools and vouchers is an ongoing debate that is currently being
-argued in places from the local school board meetings to state supreme courts. Both charter
-schools and school voucher programs are collectively referred to as “school choice” initiatives,
-in that they allow parents to choose educational options for their children that are outside of the
-traditional public school system. A school voucher program provides parents with certificates
-that are used to pay for education at a school of their choice, rather than the public school to
-which they are assigned. Charter schools on the other hand are publicly funded schools that have
-been freed from some of the rules, regulations, and statutes that apply to other public schools. In
-exchange, charter schools have specialized accountability for producing certain results, which
-are set forth in each school’s charter. As Americans we enjoy choices and often associate choice
-as something positive. Being able to choose a school may sound like a reasonable initiative on
-the surface, but after a closer look it has serious problems. School choice turns out to not only be
-a bad idea; it’s also a violation of our constitution.
-Considering the many challenges facing public schools, it’s understandable that many
-people would be eager to pursue new options. Supporters of school choice point out that under
-the current public school system, parents with economic means already exercise school choice by
-moving from areas with failing or dangerous schools to neighborhoods with better, safer schools.
-Their argument is that school choice would allow all parents the freedom, regardless of income 
- Liles 2
-level, to select the school that provides the best education (Chub and Moe). Schools would then
-have to compete for students by offering higher academic results and greater safety. Schools
-unable to measure up to the standards of successful schools would fail and possibly close.
-Activists within the school choice movement can be applauded for seeking to improve public
-education, but the changes they propose would in fact seriously damage public education as a
-whole. 
+Below are basic commands from the following site:https://support.rstudio.com/hc/en-us/articles/200404846-Working-in-the-Console
+
+Working in the Console
+
+Overview
+
+The RStudio console includes a variety of features intended to make working with R more productive and straightforward. This article reviews these features. Learning to use these features along with the related features available in the Source and History panes can have a substantial payoff in your overall productivity with R.
+
+Code Completion
+
+RStudio supports the automatic completion of code using the Tab key. For example, if you have an object named pollResults in your workspace you can type poll and then Tab and RStudio will automatically complete the full name of the object.
+
+The code completion feature also provides inline help for functions whenever possible. For example, if you typed sub then pressed Tab you would see:
+
+Image: http://www.rstudio.com/images/docs/using_console_completion.png
+Code completion also works for function arguments, so if you typed subset( and then pressed Tab you'd see the following:
+
+Image: http://www.rstudio.com/images/docs/using_console_completion_args.png
+Retrieving Previous Commands
+
+As you work with R you'll often want to re-execute a command which you previously entered. As with the standard R console, the RStudio console supports the ability to recall previous commands using the arrow keys:
+
+Up — Recall previous command(s)
+Down — Reverse of Up
+If you wish to review a list of your recent commands and then select a command from this list you can use Ctrl+Up to review the list (note that on the Mac you can also use Command-Up):
+
+Image: http://www.rstudio.com/images/docs/using_console_history_popup.png
+You can also use this same keyboard shortcut to quickly search for commands that match a given prefix. For example, to search for previous instances of the plot function simply type plot and then Ctrl+Up:
+
+Image: http://www.rstudio.com/images/docs/using_console_history_search_popup.png
+Console Title Bar
+
+This screenshot illustrates a few additional capabilities provided by the Console title bar:
+
+Display of the current working directory.
+The ability to interrupt R during a long computation.
+Minimizing and maximizing the Console in relation to the Source pane (using the buttons at the top-right or by double-clicking the title bar).
+Image: http://www.rstudio.com/images/docs/using_console_title_bar.png
+Keyboard Shortcuts
+
+Beyond the history and code-completion oriented keyboard shortcuts described above, there are a wide variety of other shortcuts available. Some of the more useful shortcuts include:
+
+Ctrl+1 — Move focus to the Source Editor
+Ctrl+2 — Move focus to the Console
+Ctrl+L — Clear the Console
+Esc — Interrupt R
