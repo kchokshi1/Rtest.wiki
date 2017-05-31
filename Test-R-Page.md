@@ -1,6 +1,6 @@
 Welcome to the Rtest wiki!
 
-Below are basic commands from the following site:https://support.rstudio.com/hc/en-us/articles/200404846-Working-in-the-Console
+Below are basic commands from the following site: https://support.rstudio.com/hc/en-us/articles/200404846-Working-in-the-Console
 
 Working in the Console
 
@@ -14,10 +14,10 @@ RStudio supports the automatic completion of code using the Tab key. For example
 
 The code completion feature also provides inline help for functions whenever possible. For example, if you typed sub then pressed Tab you would see:
 
-Image: http://www.rstudio.com/images/docs/using_console_completion.png
+Image: ![](http://www.rstudio.com/images/docs/using_console_completion.png)
 Code completion also works for function arguments, so if you typed subset( and then pressed Tab you'd see the following:
 
-Image: http://www.rstudio.com/images/docs/using_console_completion_args.png
+Image: ![](http://www.rstudio.com/images/docs/using_console_completion_args.png)
 Retrieving Previous Commands
 
 As you work with R you'll often want to re-execute a command which you previously entered. As with the standard R console, the RStudio console supports the ability to recall previous commands using the arrow keys:
@@ -29,7 +29,7 @@ If you wish to review a list of your recent commands and then select a command f
 Image: http://www.rstudio.com/images/docs/using_console_history_popup.png
 You can also use this same keyboard shortcut to quickly search for commands that match a given prefix. For example, to search for previous instances of the plot function simply type plot and then Ctrl+Up:
 
-Image: http://www.rstudio.com/images/docs/using_console_history_search_popup.png
+Image: ![](http://www.rstudio.com/images/docs/using_console_history_search_popup.png)
 Console Title Bar
 
 This screenshot illustrates a few additional capabilities provided by the Console title bar:
@@ -37,7 +37,7 @@ This screenshot illustrates a few additional capabilities provided by the Consol
 Display of the current working directory.
 The ability to interrupt R during a long computation.
 Minimizing and maximizing the Console in relation to the Source pane (using the buttons at the top-right or by double-clicking the title bar).
-Image: http://www.rstudio.com/images/docs/using_console_title_bar.png
+Image: ![](http://www.rstudio.com/images/docs/using_console_title_bar.png)
 Keyboard Shortcuts
 
 Beyond the history and code-completion oriented keyboard shortcuts described above, there are a wide variety of other shortcuts available. Some of the more useful shortcuts include:
